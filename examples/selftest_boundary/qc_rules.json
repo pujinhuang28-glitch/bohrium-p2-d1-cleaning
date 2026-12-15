@@ -1,0 +1,4 @@
+{
+  "keep_policy": "most_complete",
+  "outlier_policy": "flag"
+}

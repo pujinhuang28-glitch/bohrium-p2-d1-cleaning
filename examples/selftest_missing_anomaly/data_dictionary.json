@@ -1,0 +1,53 @@
+{
+  "fields": [
+    {
+      "name": "sample_id",
+      "type": "string",
+      "primary_key": true
+    },
+    {
+      "name": "analyte",
+      "type": "string"
+    },
+    {
+      "name": "value",
+      "type": "number"
+    },
+    {
+      "name": "unit",
+      "type": "string"
+    },
+    {
+      "name": "measured_on",
+      "type": "date"
+    },
+    {
+      "name": "comment",
+      "type": "string"
+    }
+  ],
+  "metrics": {
+    "pH": {
+      "type": "number",
+      "unit": "1",
+      "valid_min": 0,
+      "valid_max": 14
+    },
+    "as": {
+      "type": "number",
+      "canonical_unit": "µg/L",
+      "valid_min": 0,
+      "valid_max": 500
+    },
+    "nitrate": {
+      "type": "number",
+      "canonical_unit": "mg/L",
+      "valid_min": 0,
+      "valid_max": 100
+    }
+  },
+  "primary_key": [
+    "sample_id",
+    "analyte"
+  ]
+}

@@ -1,0 +1,16 @@
+record_id;metric;value;unit;collected_at;note
+S-01;pH;7,2;1;2024-03-01T08:00:00+08:00;ok
+S-02;pH;7,4;1;2024-03-01T09:00:00+08:00;ok
+S-01;pH;7,2;1;2024-03-01T08:00:00+08:00;ok
+ S-02 ;pH;7.4;1;2024-03-01T09:00:00+08:00;ok
+S-03;lead;0.5;mg/L;2024-03-01T12:00:00+08:00;unit variant
+S-04;lead;600;µg/mL;2024-03-01T13:00:00Z;
+S-05;lead;<0.01;mg/L;2024-03-01;below LOD
+S-06;lead;-999;mg/L;2024-03-01;sENTINEL
+S-07;lead;0;mg/L;2024-03-01;true zero
+S-08;lead;1.23E-3;mg/L;2024-03-01;scientific
+S-09;lead;1200;mg/L;2024-03-01;out of range
+S-10;lead;未检出;mg/L;2024-03-01;not detected
+S-11;lead;未检测;mg/L;2024-03-01;not measured
+S-12;turbidity;12.5;NTU;2024-03-02;custom unit
+S-13;turbidity;1.2E+1;NTU;2024-03-02;scientific

@@ -1,0 +1,1 @@
+# Cleaning workorder (self-test missing/anomaly data)\n\n- Use `sample_id` and `analyte` as the primary key.\n- Merge all tables into a combined view in addition to per-table files.\n- Do not impute missing values.\n- Outliers should be flagged, not removed.\n

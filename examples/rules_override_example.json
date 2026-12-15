@@ -1,0 +1,48 @@
+{
+  "primary_key": ["sample_id", "metric"],
+  "merge_tables": true,
+  "dedupe": true,
+  "keep_policy": "most_complete",
+  "outlier_policy": "flag",
+  "field_canonical_units": {
+    "value": "µg/mL"
+  },
+  "unit_preference": {
+    "mg/L": "µg/mL"
+  },
+  "timezone": "Asia/Shanghai",
+  "output_utc": true,
+  "missing_codes": ["-999", "NA"],
+  "fields": [
+    {
+      "name": "value",
+      "type": "number",
+      "valid_min": 0,
+      "valid_max": 1000,
+      "outlier_policy": "flag"
+    }
+  ],
+  "metrics": [
+    {
+      "name": "pH",
+      "type": "number",
+      "canonical_unit": "1",
+      "valid_min": 0,
+      "valid_max": 14
+    },
+    {
+      "name": "lead",
+      "type": "number",
+      "canonical_unit": "µg/mL",
+      "valid_min": 0,
+      "valid_max": 1000
+    },
+    {
+      "name": "turbidity",
+      "type": "number",
+      "canonical_unit": "NTU",
+      "valid_min": 0,
+      "valid_max": 4000
+    }
+  ]
+}

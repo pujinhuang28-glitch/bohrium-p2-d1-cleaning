@@ -1,0 +1,31 @@
+primary_key: [sample_id, metric]
+merge_tables: true
+dedupe: true
+keep_policy: most_complete
+outlier_policy: flag
+timezone: Asia/Shanghai
+output_utc: true
+missing_codes: ["-999", "NA"]
+field_canonical_units:
+  value: µg/mL
+unit_preference:
+  mg/L: µg/mL
+metrics:
+  pH:
+    type: number
+    canonical_unit: "1"
+    valid_min: 0
+    valid_max: 14
+    description: pH is dimensionless and must stay within 0-14
+  lead:
+    type: number
+    canonical_unit: µg/mL
+    valid_min: 0
+    valid_max: 1000
+    description: dissolved lead concentration
+  turbidity:
+    type: number
+    canonical_unit: NTU
+    valid_min: 0
+    valid_max: 4000
+    description: nephelometric turbidity units

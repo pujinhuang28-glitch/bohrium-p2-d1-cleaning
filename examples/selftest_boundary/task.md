@@ -1,0 +1,1 @@
+# Cleaning workorder (self-test boundary data)\n\n- Use `record_id` and `metric` as the primary key.\n- Do not impute missing values.\n- Outliers should be flagged, not removed.\n- Convert mg/L to µg/mL.\n- All timestamps are Asia/Shanghai; convert to UTC.\n

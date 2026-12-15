@@ -1,0 +1,7 @@
+field,type,unit,canonical_unit,valid_min,valid_max,allowed,missing_codes,primary_key,description
+sample_id,string,,,,,,,true,unique sample or record identifier
+metric,string,,,,,,,true,measured quantity name (long-format tables)
+value,number,mg/L,µg/mL,0,1000,,"-999;NA",false,reported aggregate value; never imputed
+unit,string,,,,,,,false,unit exactly as reported in the source
+collected_at,datetime,,,,,,,false,sampling/publication timestamp (ISO-8601 preferred)
+note,string,,,,,,,false,free-text remark copied without interpretation

@@ -1,0 +1,1 @@
+# Cleaning workorder (self-test data)\n\n- Use `record_id` as the primary key.\n- Do not impute missing values.\n- Convert mg/L to µg/mL.\n- Keep the most complete record when duplicates occur.\n

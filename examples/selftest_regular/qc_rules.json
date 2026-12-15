@@ -1,0 +1,6 @@
+{
+  "merge_tables": false,
+  "dedupe": true,
+  "keep_policy": "most_complete",
+  "outlier_policy": "flag"
+}

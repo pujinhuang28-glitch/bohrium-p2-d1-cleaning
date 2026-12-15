@@ -1,0 +1,53 @@
+{
+  "fields": [
+    {
+      "name": "record_id",
+      "type": "string",
+      "primary_key": true
+    },
+    {
+      "name": "metric",
+      "type": "string"
+    },
+    {
+      "name": "value",
+      "type": "number"
+    },
+    {
+      "name": "unit",
+      "type": "string"
+    },
+    {
+      "name": "collected_at",
+      "type": "datetime"
+    },
+    {
+      "name": "note",
+      "type": "string"
+    }
+  ],
+  "metrics": {
+    "pH": {
+      "type": "number",
+      "unit": "1",
+      "valid_min": 0,
+      "valid_max": 14
+    },
+    "lead": {
+      "type": "number",
+      "canonical_unit": "µg/mL",
+      "valid_min": 0,
+      "valid_max": 1000
+    },
+    "turbidity": {
+      "type": "number",
+      "canonical_unit": "NTU",
+      "valid_min": 0,
+      "valid_max": 4000
+    }
+  },
+  "primary_key": [
+    "record_id",
+    "metric"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "fields": [
+    {
+      "name": "record_id",
+      "type": "string",
+      "primary_key": true,
+      "description": "unique record identifier"
+    },
+    {
+      "name": "site",
+      "type": "string",
+      "allowed": [
+        "north",
+        "south"
+      ]
+    },
+    {
+      "name": "ph",
+      "type": "number",
+      "unit": "1",
+      "valid_min": 0,
+      "valid_max": 14
+    },
+    {
+      "name": "concentration",
+      "type": "number",
+      "unit": "mg/L",
+      "canonical_unit": "µg/mL",
+      "valid_min": 0,
+      "valid_max": 1000
+    },
+    {
+      "name": "collected_at",
+      "type": "datetime",
+      "timezone": "UTC"
+    }
+  ],
+  "primary_key": [
+    "record_id"
+  ]
+}

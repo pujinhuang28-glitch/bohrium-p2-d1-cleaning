@@ -1,0 +1,30 @@
+{
+  "case_id": "selftest-missing_anomaly",
+  "task": "Clean the supplied table(s) according to the dictionary, QC rules and workorder.",
+  "output_contract": {
+    "cleaned_tables": {
+      "type": "array"
+    },
+    "quality_report": {
+      "type": "string"
+    },
+    "rules": {
+      "type": "string"
+    },
+    "code_paths": {
+      "type": "array"
+    },
+    "evidence_paths": {
+      "type": "array"
+    },
+    "status": {
+      "type": "string"
+    },
+    "uncertainty": {
+      "type": "array"
+    },
+    "row_flow": {
+      "type": "object"
+    }
+  }
+}
